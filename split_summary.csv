@@ -1,0 +1,5 @@
+split,EC,normal,Total,Share (%)
+train,965,778,1743,71.61
+validation,190,148,338,13.89
+test,198,155,353,14.5
+Total,1353,1081,2434,100.0

@@ -1,0 +1,7 @@
+Stage,Count
+Original images,4964
+Corrupted / unreadable removed,0
+Exact duplicates removed,2530
+Label-conflicting exact copies removed,0
+Cross-class near-duplicates removed,0
+Final images,2434
