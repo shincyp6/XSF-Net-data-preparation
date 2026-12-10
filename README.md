@@ -1,7 +1,6 @@
 # XSF-Net / AD-MShOA–ABC: data preparation release
 
-Supporting files for the manuscript "Bio-Inspired Adaptive Mantis Shrimp–Artificial Bee Colony
-Optimization of a Dual-Branch State-Space Network for Esophageal Cancer Classification".
+Data-preparation files for leakage-aware esophageal cancer classification on the Kaggle Esophageal Cancer Endoscopy Image Dataset: cleaned-image manifest with SHA-256 hashes, near-duplicate groups, fixed train/validation/test splits, preprocessing notebook and dependency versions
 
 ## Source data
 Esophageal Cancer Endoscopy Image Dataset (Kaggle):
