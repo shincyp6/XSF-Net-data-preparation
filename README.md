@@ -24,7 +24,7 @@ The images are not redistributed here; download them from Kaggle.
    -> 5229 training images.
 7. Threshold sensitivity: tau in {16, 24, 32, 40, 48}, ten partitions (seeds 0-9); audit threshold 40.
 
-## Files in data/
+## Data files
 - dataset_manifest.csv: one row per retained image (filename, split, class, group, original Kaggle file, SHA-256, copies in Kaggle)
 - kaggle_inventory.csv: all 4964 original Kaggle files with SHA-256
 - exact_duplicates_removed.csv: the 2530 removed copies and the kept copy
@@ -41,6 +41,6 @@ Retained file names = first 16 characters of the SHA-256 hash + original Kaggle 
 
 ## Reproduction
 Install requirements.txt, download the Kaggle dataset as esophageal.zip, set DRIVE_PATH in the
-notebook and run all cells. The run is deterministic and reproduces every file in data/.
+notebook and run all cells. The run is deterministic and reproduces every CSV file in this repository.
 
 The AD-MShOA–ABC optimizer implementation is available from the corresponding author upon request.
